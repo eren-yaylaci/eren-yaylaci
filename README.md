@@ -1,4 +1,4 @@
-# Eren Yaylacı
+# Eren YAYLACI
 
 I’m a mechanical engineer and an M.Sc. student at Kocaeli University. I work in computational fluid dynamics (CFD), with a particular interest in turbulence modelling, heat transfer and the numerical methods behind flow solvers.
 
